@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+briefready.db
+.env
+.streamlit-runtime/
+.venv-streamlit/
+frontend/node_modules/
+frontend/dist/
